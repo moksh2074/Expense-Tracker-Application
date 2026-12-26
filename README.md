@@ -121,6 +121,7 @@ Start the backend server:
 
 ```bash
 npm start
+nodemon
 ```
 
 The API server will run on `http://localhost:5000`.
